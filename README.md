@@ -1,93 +1,205 @@
-# Group 7
+# EC327 Final Project - Group 7 - BurgerBash
+---
+
+## Summary
+### Project type - Animated Game
+Animated Android Game App "Burger Bash"
+
+### TL;DR 
+Control a chef flipping food at descending hungry children, aiming to feed them before they reach the bottom!
+
+### Description
+Burger Bash is an Android Studio app project that combines custom game mechanics, object-oriented programming,
+and a seamless user interface to create an exciting arcade-style experience. Built with Java and select C++ calculation,
+the app utilizes an abstract GameObject class to define core behaviors like movement, collision detection, and rendering.
+A GameView class allows for dynamic canvas-based drawing with extended subclasses for specialized objects such as a player-controlled chef,
+food projectiles, and enemy children. The class utilizes a Handler for maintaining a consistent frame rate
+(initially 60, but lowered to optimize performance). Bitmap images are scaled and managed for optimized rendering,
+while game logic updates objects iteratively to handle events. Sound Effects, high scores, and other traditional components
+of retro arcade-based games have also been added!
+
+## Authors
+### Group members
+
+GabrielMalek - gmalek@bu.edu
+
+JillianSpears - jmaries@bu.edu
+
+MatthewWatkins - mwatk@bu.edu
+
+MelindaTran - meltran@bu.edu
+
+JonathanCrawford - jcraw@bu.edu
+
+ElliotAlbright - alright@bu.edu
+
+IoannisKontothanassis - alexiosk@bu.edu
+
+### Roles
+
+The group role table has remained unchanged, as all members contributed equitably to the project. Each member actively participated in coding specific classes, methods, and backend Java logic, while also collaborating on the UI and front-end interaction to ensure a seamless user experience. Additionally, individual members took ownership of various components of the game, including:
+
+- Managing timeline                                                                             
+    - MelindaTran, GabrielMalek
+- Designing a chef that operates based on user-control                                          
+    - IoannisKontothanassis
+- Designing GameObject Class and methods
+    - ElliotAlbright
+- Developing enemies that move at different speeds depending on type of enemy                   
+    - MatthewWatkins, MelindaTran
+- Designing projectiles that move at different speeds and contain different damage levels        
+    - JonathanCrawford, GabrielMalek
+- Integrating projectiles and enemies so they damage each other
+    - ElliotAlbright
+- Implementing game mechanics such as start game functionality, buttons, and layout             
+    - MelindaTran, GabrielMalek, JillianSpears
+- Creating original artwork
+    - GabrielMalek, JillianSpears
+- Developing the information and rules page
+    - MelindaTran
+- Setting up difficulty levels
+    - ElliotAlbright, MatthewWatkins
+- Integrating phone movement as a game control mechanic
+    - MatthewWatkins
+- Implementing a system for tracking the score
+    - MatthewWatkins
+- Implemented option to alter art in game
+    - MatthewWatkins
+- Implementing c++ function calculations
+    - IoannisKontothanassis
+- Testing and debugging issues during integration      
+    - All                                                 
+- Documenting code 
+    - All                                                                                        
+
+These contributions showcase the diverse and balanced efforts of the team toward creating a cohesive and engaging game.
+
+|Name                 | Front End 1    | Front End 2 | Back End 1 | Back End 2 | Documenter | Tester    | Total |
+| ------------------- | -------------- | ----------- | ---------- | ---------- | ---------- | --------- | ----- | 
+|ElliotAlbright       |14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|JillianSpears        |14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|IoannisKontothanassis|14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|MatthewWatkins       |14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|MelindaTran          |14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|GabrielMalek         |14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|JonathanCrawford     |14.28571429     |14.28571429  |14.28571429 |14.28571429 |14.28571429 |14.28571429|   100 |
+|total                |     100        |     100     |     100    |     100    |     100    |     100   |       |
+
+---
+## Accomplishments
+
+### Minimum requirements
+#### Completed
+
+Moving graphical pieces - player, enemies, & food projectiles meet this requirement.
+
+User control of moving pieces - player & food projectiles meet this requirement.
+
+Score that changes based on satisfied requirements - User score goes up as children are fed,
+different children provide different amounts of points.
+
+Simple GUI - Inspired by space invaders a minimalist arcade design & clear button instructions satisfy this requirement. We used an 8-bit program online to design our characters and projectiles.
+
+Clear rule documentation - the "info" option in-game provides this information and satisfies this requirement.
+
+No internet dependency - local emulators run the app without dependencies on internet connection.
+
+Intellectual property - no violations of existing copyright, trademark, patent, trade secrets - all work is
+original or royalty free.
+
+### Possible features
+#### Completed
+
+[10%] Phone movement interaction - tilting the phone allows the user to interact with the game enemies,
+satisfying this requirement.
+
+[10%] High-score list - a local high score list is tracked as the user plays the game and closes/ opens the app,
+satisfying this requirement.
+
+[10%] Rule tweaks - The user can select an easy, medium, or hard mode, directly setting the
+enemy speeds and meeting this requirement.
+
+[10%] Sound effects - sound effects are played when the user fires a projectile, feeds a child once,
+and 'defeats' a child, satisfying this requirement.
 
 
+#### Partially completed
 
-## Getting started
+[10%] (initially), [8%] Allows the user to modify colors on screen to be inverted however that is the only major option changed
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+[20%] (initially), [10%] (implemented) Lower-level language calculations - multiple back-end calculations like
+contact detection are implemented in C++, meeting this requirement.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+---
+## Execution
 
-## Add your files
+### Project source
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+To access our source code go to the BurgerBash project and follow this path: app/src/main. 
+From main you can access either our **Front End**, **Back End**, or **C++ calculations**
 
-```
-cd existing_repo
-git remote add origin https://agile.bu.edu/gitlab/ec327-public-projects/2024/group-7.git
-git branch -M master
-git push -uf origin master
-```
+**Front End:**
+Use this link: https://agile.bu.edu/gitlab/ec327/projects/group7project/-/tree/code/BurgerBash/app/src/main/res
+Or follow this path app/src/main/res to access our layout, all images (pngs and drawables), and sounds. This folder contains activity_main.xml which is what the user will interact with while playing our game. 
 
-## Integrate with your tools
+**Back End:**
 
-- [ ] [Set up project integrations](https://agile.bu.edu/gitlab/ec327-public-projects/2024/group-7/-/settings/integrations)
+Follow this path: java/com/example/burgerbash
+Or use this link: https://agile.bu.edu/gitlab/ec327/projects/group7project/-/tree/code/BurgerBash/app/src/main/java/com/example/burgerbash 
+This path contains the individual code files for characters, projectiles, MainActivity, GameView, and GameObject. 
+GameObject contains the entities in the game world, such as characters, foods, projectiles, or any interactable object.
+MainActivity manages the lifecycle of the game, user input, and high-level flow.
 
-## Collaborate with your team
+1. MainActivity sets up the GameView, which acts as the canvas for rendering the game.
+2. The GameView contains and manages multiple GameObjects, such as children and hamburgers.
+3. GameObjects interact with each other (e.g., collision detection between a hamburger and a child).
+4. MainActivity oversees the entire game lifecycle and ensures the game runs smoothly.
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+**C++ Calculations**
+Some of our project uses C++ to run certain functions. The files for this code can be found here:https://agile.bu.edu/gitlab/ec327/projects/group7project/-/tree/code/BurgerBash/app/src/main/cpp 
 
-## Test and Deploy
+### Installation
 
-Use the built-in continuous integration in GitLab.
+TO INSTALL AND RUN ON LAB MACHINES:
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+1. If Android Studio has not been set up for the user on the Linux lab machines, set up the IDE by navigating to :
 
-***
+https://docs.google.com/presentation/d/1F7kcaVvIyfCbrotuaUEwZMLCOuRMOlDT-7l-auS9tTg/edit?usp=sharing
 
-# Editing this README
+2. Go to "Group 7" repository on GitHub and navigate to "code" branch.
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+3. Click the blue "Code" dropdown menu, download the source code as a .zip file, and locate the file in your "Downloads."
 
-## Suggestions for a good README
+4. Right-click the .zip and extract the files to your desired local repository.
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+5. Open the project in Android Studio. Select an emulator in Android Studio and run the app on the emulator!
 
-## Name
-Choose a self-explaining name for your project.
+### Usage
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+The app opens with a start screen. From there, you can play an easy, medium, or hard version of the game- implementing a
+different cooldown time for the three food projectiles at each difficulty. When the game has started, move the chef left and right using the arrows at the bottom of the screen, and fire different foods using the clearly labelled buttons. Different
+children have different amounts of "health," and give different amounts of points for being fed. A wave/level system alters
+the spawn rate of different types of children as the game progresses. If a child gets past the chef, you are returned to the start screen. You can also implement tilt controls, moving the chef with left/rightward tilts of the device.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+---
+## Miscellaneous
+### Extra Features
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+A dynamic health & damage system should be highlighted - different food types fit different strategies, as the faster
+moving foods and children have higher damage/health values.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+### Challenges
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+Night mode/ sprite color change implementations were considered and attempted- a filter was created
+to dim the colors of each sprite, but the screen became completely covered in the filter.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+### Supporting material
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+Link to Canva presentation: 
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+https://www.canva.com/design/DAGYSw18Rc0/uWzjinjyDDuGFpmFykncoQ/view?utm_content=DAGYSw18Rc0&utm_campaign=designshare&utm_medium=link&utm_source=editor
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+### Release
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+We are comfortable with our project being available to the broader public.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.

@@ -1,0 +1,297 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Start Screen -->
+    <LinearLayout
+        android:id="@+id/info_page"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:visibility="gone">
+
+        <EditText
+            android:id="@+id/editTextText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:inputType="text"
+            android:textColor="#000000"
+            android:text="BurgerBash Information" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:text="1) Choose a game level" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:text="2) Use the side buttons to move the chef" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:text="3) Choose the food to throw ! Different foods have different speeds/ effectiveness" />
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:text="4) Try to feed the kids before they reach the bottom !" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="match_parent"
+            android:layout_height="537dp"
+            android:text="    " />
+
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#000000"
+            android:text="I got it !" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/start_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#FFFFFF"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:id="@+id/high_score_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="High Score: 0"
+            android:textColor="#000000"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/instructions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="16dp"
+            android:text="Tap to throw food at hungry children. Serve quickly to earn points and level up!"
+            android:textColor="#000000"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/start_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#FF6347"
+            android:padding="8dp"
+            android:text="Start Game"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/difficulty_choice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp"
+            android:text="Choose difficulty level: Easy"
+            android:textColor="#000000"
+            android:textSize="20sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:visibility="visible">
+
+            <Button
+                android:id="@+id/difficulty_easy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF6347"
+                android:padding="8dp"
+                android:text="Easy"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/difficulty_medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF6347"
+                android:padding="8dp"
+                android:text="Medium"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/difficulty_hard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0dp"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="#FF6347"
+                android:padding="8dp"
+                android:text="Hard"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tilt_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Tilt movement: false"
+            android:textColor="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/tilt_setting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="#FF6347"
+            android:padding="8dp"
+            android:text="Tilt"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:id="@+id/visual_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Visuals"
+            android:textColor="#000000"
+            android:textSize="20sp" />
+
+        <Button
+            android:id="@+id/invert_colors"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:backgroundTint="#FF6347"
+            android:padding="8dp"
+            android:text="Invert"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/game_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#79B379"
+        android:backgroundTint="#3b8132"
+        android:rotationX="0"
+        android:visibility="gone">
+
+        <!-- Game Area (Custom View) -->
+        <com.example.burgerbash.GameView
+            android:id="@+id/game_area"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#3b8132" />
+
+        <!-- Score Display -->
+        <TextView
+            android:id="@+id/score_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|end"
+            android:layout_margin="8dp"
+            android:background="#000000"
+            android:padding="8dp"
+            android:text="Score: 0"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp" />
+
+        <!-- Food Selector -->
+        <LinearLayout
+            android:id="@+id/food_selector"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:background="#79B379"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="8dp"
+            android:visibility="visible">
+
+            <!-- Left Button -->
+            <Button
+                android:id="@+id/button_left"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@drawable/ic_triangle_left"
+                android:contentDescription="Move Left"
+                android:padding="0dp"
+                android:visibility="visible" />
+
+            <Button
+                android:id="@+id/select_burger"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:background="#000000"
+                android:text="Burger"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/select_pretzel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:background="#000000"
+                android:text="Pretzel"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/select_churro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="#000000"
+                android:text="Churro"
+                android:textColor="#FFFFFF" />
+
+            <!-- Right Button -->
+            <Button
+                android:id="@+id/button_right"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="2dp"
+                android:background="@drawable/ic_triangle_right"
+                android:contentDescription="Move Right"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/InfoButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Info" />
+
+    </FrameLayout>
+
+</LinearLayout>
+
+

@@ -1,0 +1,36 @@
+package com.example.burgerbash;
+
+import android.graphics.Bitmap;
+
+public class SkinnyChild extends Enemy{
+    private int screenWidth;
+    private int screenHeight;
+    public SkinnyChild(int x, int y, Bitmap image, int screenWidth, int screenHeight, GameView gameView) {
+        super(x, y, image, 5, gameView);
+        this.screenWidth = screenWidth;
+        this.screenHeight = screenHeight;
+        this.speedX = 120;
+        speedX *= (Math.random()>0.5)?-1:1;
+        this.speedY = 120;
+    }
+
+    @Override
+    public void update() {
+        super.update(); //Updates postion based on speed
+
+        if (x-map.getWidth()/2 <= 0) {
+            speedX = -speedX;
+            int[] newPos = {55, y};
+            setPos(newPos);
+        }
+        else if (x + map.getWidth()/2 >= screenWidth) {
+            speedX = -speedX;
+            int[] newPos = {screenWidth-55, y};
+            setPos(newPos);
+        }
+
+        if (y-map.getHeight()/2 + map.getHeight()/2 >= screenHeight) {
+            isAlive = false;
+        }
+    }
+}
